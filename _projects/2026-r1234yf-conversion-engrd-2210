@@ -1,0 +1,13 @@
+---
+layout: project
+title: A/C Refrigerant Conversion
+description: Thermodynamic analysis of car AC system to low-GWP refregirant switching
+technologies:
+  - Thermodynamic Cycle Analysis
+  - Excel
+  - Property Table Interpolation
+featured: true   # change to true to always show this project on your home page
+image: /assets/images/ac-cycle.png
+imagealt:  Diagram of a vapor-compression refrigeration cycle with compressor, condenser, expansion valve and evaporator
+---
+
