@@ -257,8 +257,8 @@ main {
   width: 160px;
   height: 160px;
   border-radius: 50%;
-  object-fit: cover;
-  object-position: 50% 15%;
+  object-fit: contain;
+  background: linear-gradient(90deg, #858583 0%, #acaca6 100%);
   flex: none;
   margin-left: auto;
 }
