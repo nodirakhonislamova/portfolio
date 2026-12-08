@@ -2,15 +2,14 @@
 ---
 layout: project
 title: Lightweight Pratt Truss Footbridge
-description: Design and mass optimization of a 12-meter pedestrian bridge
+description: Structural analysis and weight optimization of a pedestrian bridge
 technologies:
   - MATLAB
   - Structural Analysis
-  - Mechanics of Materials
   - Design Optimization
 featured: true
 image: /assets/images/pratt-truss.png
-imagealt: Force distribution in the final Pratt truss design
+imagealt: Pratt truss bridge model generated in MATLAB
 ---
 
 ## Overview
