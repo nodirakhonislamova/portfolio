@@ -11,6 +11,8 @@ image: /assets/images/ac-cycle.png
 imagealt: Vapor-compression refrigeration cycle diagram
 ---
 
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
 ## Overview
 
 In this project, I analyzed the thermodynamic performance of an automotive air conditioning system when switching from R-134a to R-1234yf, a refrigerant with a much lower global warming potential.
