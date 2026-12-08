@@ -1,14 +1,14 @@
 ---
 layout: project
 title: A/C Refrigerant Conversion
-description: Thermodynamic analysis of car AC system to low-GWP refregirant switching
+description: Thermodynamic analysis of an automotive A/C system transitioning from R-134a to R-1234yf
 technologies:
   - Thermodynamic Cycle Analysis
-  - Excel
   - Property Table Interpolation
-featured: true   # change to true to always show this project on your home page
+  - Excel
+featured: true
 image: /assets/images/ac-cycle.png
-imagealt:  Vapor-compression refrigeration cycle diagram
+imagealt: Vapor-compression refrigeration cycle diagram
 ---
 
 ## Overview
