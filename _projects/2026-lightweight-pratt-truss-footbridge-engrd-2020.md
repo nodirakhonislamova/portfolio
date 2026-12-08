@@ -10,6 +10,7 @@ featured: true
 image: /assets/images/pratt-truss.png
 imagealt: Pratt truss bridge model generated in MATLAB
 ---
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
 ## Overview
 
