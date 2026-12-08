@@ -461,18 +461,24 @@ This project helped me understand that designing a structure is not just about m
 
 ## MATLAB Code and Results
 
+- [Engineering notebook (PDF)]({{ '/assets/pratt_notebook.pdf' | relative_url }})
 - [MATLAB script]({{ '/assets/pratt_final.m' | relative_url }})
-- [Height comparison]({{ '/assets/files/aluminum_height_comparison.csv' | relative_url }})
-- [Final member calculations]({{ '/assets/files/aluminum_final_members.csv' | relative_url }})
+- [Height comparison]({{ '/assets/images/aluminum_height_comparison.csv' | relative_url }})
+- [Final member calculations]({{ '/assets/images/aluminum_final_members.csv' | relative_url }})
 
 ## References
 
 - ENGRD 2020 Mechanics of Solids, Cornell University, Fall 2026. Portfolio project assignment and course notes.
 
-<!-- Add verified material property and slenderness references. -->
+- American Institute of Steel Construction (2022).
+  [Specification for Structural Steel Buildings (ANSI/AISC 360-22)](https://welovesteelconstruction.ssi-steel.com/wp-content/uploads/2024/08/Specification-AISC-360-22_Specification-for-Structural-Steel-Buildings.pdf).
+  Sections D1 and E2.
 
 ## AI Usage
 
 
+I used Claude (Anthropic) as a checker, not to write code or make design decisions. I used it to get a roadmap of the analysis steps, confirm that my geometry, member forces and section calculations were correct, check whether AISC slenderness limits were reasonable to apply to aluminum, and review the published page for broken links. Partway through, I asked it to reduce its guidance and only confirm whether my steps were right.
 
-<!-- Attach AI prompts, responses and verification records. -->
+I verified its answers with hand calculations of the support reactions and the midspan chord force (M/h), the equilibrium matrix rank and residual, and hand checks of the final section properties, L/r values, buckling factor of safety and mass.
+
+Full conversation: [link to shared chat](https://claude.ai/share/af73ba1b-8311-4184-a55d-843d5885e7cc)
