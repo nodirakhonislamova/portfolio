@@ -12,7 +12,7 @@ name                     : Nodirakhon Islamova
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
 description              : Mechanical engineering student at Cornell. interested in autonomous systems, mechanical design, and applied research.
-
+baseurl: "/portfolio"
 # Theme and Style
 theme: jekyll-theme-minimal
 color_scheme: light # light/default, dark, aqua, or desert
